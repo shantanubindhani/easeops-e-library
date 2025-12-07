@@ -30,7 +30,7 @@ I have worked on this project to understand FastAPI, SQLModel, and build a simpl
 
 ## Endpoints
 
-![Endpoints](images/endpoint.png)
+![Endpoints](images/endpoints.png)
 
 ## How to Run
 
