@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: easeops-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: easeops
+      POSTGRES_PASSWORD: testPass
+      POSTGRES_DB: ebookdb
+    ports:
+      - "5431:5432"
+    # tobe used only for persistant storage
+    # volumes:
+    #   - ./pgdata:/var/lib/postgresql/data
